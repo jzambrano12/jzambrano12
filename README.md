@@ -1,6 +1,6 @@
 <div align="center">
 
-  **Sr. Software Engineer · Engineering Manager · AI Engineer**
+  **Software Engineer · Engineering Manager · AI Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jzambrano12-black?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jzambrano12)
 ![Followers](https://img.shields.io/github/followers/jzambrano12?style=flat-square&logo=github&label=Followers&labelColor=black&color=black)
@@ -9,9 +9,9 @@
 
 ```yaml
 # ───────────────────────── jorge@github ─────────────────────────
-Role:       Sr. Software Developer & Engineering Manager (Front-end + AI)
-Uptime:     7+ years shipping production software
-Host:       Remote-first · Medellín, Colombia (UTC-5)
+Role:       Software Developer & Engineering Manager (Front-end + AI)
+Uptime:     8+ years shipping production software
+Host:       Medellín, Colombia (UTC-5)
 Kernel:     Autonomous LLM agents · RAG pipelines · Inference layers
 Status:     Open to AI Engineering / Tech Lead roles
 Education:  B.Sc. Informatics Engineering — Universidad Rafael Belloso Chacín
