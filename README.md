@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/27393245?v=4" width="150" alt="Jorge Zambrano"/>
-
 # Jorge Zambrano
 
 **Sr. Software Engineer · Engineering Manager · AI Engineer**
