@@ -1,65 +1,112 @@
-# Hey There, I'm Jorge! 👋🚀
+<div align="center">
 
-![Programming GIF](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)
+<img src="https://avatars.githubusercontent.com/u/27393245?v=4" width="150" alt="Jorge Zambrano"/>
 
-## Who Am I? 🕵️‍♂️
-Since diving into the programming world in 2018, I've been on an incredible journey, particularly in the frontend realm. I'm passionate about web3 and a strong advocate for open-source contributions. There's something truly magical about building for the web and being part of a community that constantly pushes the boundaries of what's possible!
+# Jorge Zambrano
 
-## Technologies I Love 💻
-I'm a tech enthusiast who thrives on caffeine and semicolons. Here are the tools and technologies I wield to bring ideas to life:
+**Sr. Software Engineer · Engineering Manager · AI Engineer**
 
-### Frontend Alchemy 🎨
-![Next.js Badge](https://img.shields.io/badge/-Nextjs-black?style=flat-square&logo=next.js)
-![React Badge](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![CSS3 Badge](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
-![Tailwind CSS Badge](https://img.shields.io/badge/-Tailwindcss-black?style=flat-square&logo=tailwind-css)
-![HTML5 Badge](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
-![Astro Badge](https://img.shields.io/badge/-Astro-black?style=flat-square&logo=astro)
-![Vue.js Badge](https://img.shields.io/badge/-Vuejs-black?style=flat-square&logo=vue.js)
-![Remix Badge](https://img.shields.io/badge/-Remix-black?style=flat-square&logo=remix)
-![Svelte Badge](https://img.shields.io/badge/-Svelte-black?style=flat-square&logo=svelte)
-![Angular Badge](https://img.shields.io/badge/-Angular-black?style=flat-square&logo=angular)
-![Apollo GraphQL Badge](https://img.shields.io/badge/-Apollo_GraphQL-black?style=flat-square&logo=apollo-graphql)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jzambrano12-black?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jzambrano12)
+[![Website](https://img.shields.io/badge/Website-jzambrano.me-black?style=flat-square&logo=astro)](https://jzambrano.me/)
 
+</div>
 
-### Backend Wizardry 🧙‍♂️
-![Node.js Badge](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=node.js)
-![Express.js Badge](https://img.shields.io/badge/-Expressjs-black?style=flat-square&logo=express)
-![MongoDB Badge](https://img.shields.io/badge/-Mongodb-black?style=flat-square&logo=mongodb)
-![Nginx Badge](https://img.shields.io/badge/-Nginx-black?style=flat-square&logo=nginx)
-![GraphQL Badge](https://img.shields.io/badge/-Graphql-black?style=flat-square&logo=graphql)
-![NestJS Badge](https://img.shields.io/badge/-Nestjs-black?style=flat-square&logo=nestjs)
+```yaml
+# ───────────────────────── jorge@github ─────────────────────────
+Role:       Sr. Software Developer & Engineering Manager (Front-end + AI)
+Uptime:     7+ years shipping production software
+Host:       Remote-first · Medellín, Colombia (UTC-5)
+Kernel:     Autonomous LLM agents · RAG pipelines · Inference layers
+Status:     Open to AI Engineering / Tech Lead roles
+Education:  B.Sc. Informatics Engineering — Universidad Rafael Belloso Chacín
 
-### Deployment Superpowers 🚀
-![Vercel Badge](https://img.shields.io/badge/-Vercel-black?style=flat-square&logo=vercel)
-![Cloudflare Badge](https://img.shields.io/badge/-Cloudflare-black?style=flat-square&logo=cloudflare)
-![Bunny.net Badge](https://img.shields.io/badge/-Bunny.net-black?style=flat-square&logo=bunny)
-![Ubuntu Badge](https://img.shields.io/badge/-Ubuntu-black?style=flat-square&logo=ubuntu)
+# ───────────────────────── Languages ─────────────────────────
+Languages.Programming:  TypeScript, JavaScript, Python
+Languages.Frontend:     React, Next.js, React Native, Expo/EAS, Astro
+Languages.Backend:      Node.js, Express, NestJS, FastAPI, GraphQL
+Languages.Data:         PostgreSQL, MySQL, NoSQL, Vector Databases
+Languages.Real:         Spanish (Native), English (Full Professional)
 
-### Testing Maestro 🧪
-![Jest Badge](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest)
-![Testing Library Badge](https://img.shields.io/badge/-Testing_Library-black?style=flat-square&logo=testing-library)
-![Vitest Badge](https://img.shields.io/badge/-Vitest-black?style=flat-square&logo=vitest)
-![Cypress Badge](https://img.shields.io/badge/-Cypress-black?style=flat-square&logo=cypress)
+# ───────────────────────── AI Engineering ─────────────────────────
+AI.Agents:      LangGraph, multi-agent orchestration, browser agents (Stagehand)
+AI.Pipelines:   RAG, ensemble models, ML inference layers
+AI.Delivery:    Architecture, model selection, deployment, observability, cost control
 
-### Module Creation Wizards 🪄
-![Babel Badge](https://img.shields.io/badge/-Babel-black?style=flat-square&logo=babel)
-![Vite Badge](https://img.shields.io/badge/-Vite-black?style=flat-square&logo=vite)
-![Rollup Badge](https://img.shields.io/badge/-Rollup-black?style=flat-square&logo=rollup)
-![Webpack Badge](https://img.shields.io/badge/-Webpack-black?style=flat-square&logo=webpack)
+# ───────────────────────── Ops & Tooling ─────────────────────────
+Cloud:      AWS, Google Cloud, Cloudflare, Vercel
+Build:      GitHub Actions, Turbo, Vite, Webpack, Rollup, Babel
+Testing:    Jest, Vitest, Testing Library, Cypress, E2E
+Design:     TailwindCSS, Shadcn, Design Systems, Accessibility (ARIA), Figma
+Web3:       ethers.js, IPFS, Thirdweb
 
-### We Love Typing! ⌨️
-![TypeScript Badge](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
+# ───────────────────────── Leadership ─────────────────────────
+Leadership: Agile, OKRs, roadmapping, mentoring, cross-functional alignment
+Teams:      Squads of up to 6 engineers, plus design, QA and product
+```
 
-### CMS Chronicles 📚
-![Strapi Badge](https://img.shields.io/badge/-Strapi-black?style=flat-square&logo=strapi)
-![Sanity Badge](https://img.shields.io/badge/-Sanity-black?style=flat-square&logo=sanity)
-![WordPress Badge](https://img.shields.io/badge/-Wordpress-black?style=flat-square&logo=wordpress)
+## 🚀 What I've been building
 
-### Version Control Virtuoso 🎸
-![Git Badge](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub Actions Badge](https://img.shields.io/badge/-Github_Actions-black?style=flat-square&logo=github-actions)
+- **Autonomous QA agents (MUTA)** — a Jira webhook fires on `Ready for QA` and dispatches up to 10 concurrent browser-based LLM agents through an Express + p-queue orchestrator. Each agent writes its own test plan, executes it with Stagehand and reports structured results back to Jira, cutting manual QA effort and shortening release cycles.
+- **Election-forecast ensembles (Avvy)** — led the v2 rewrite of an AI election-prediction tool: data pipelines, ensemble models in Python and the rollout that correctly forecast U.S. presidential and Senate results.
+- **Synthetic audiences** — an AI product that lets brands test messaging on virtual cohorts before launch. Designed the APIs, built the ML inference layer and set up the DevOps pipelines.
+- **Servio App (Co-founder, CEO/CTO)** — React Native + Expo MVP, 50+ discovery interviews, 400+ professionals screened through a 70% automated selection funnel and a Next.js admin panel.
+- **Web3 "Netflix"** — movies minted and sold as NFTs with sub-second playback for purchased titles, plus an IPFS hosting layer that cut storage costs by ~70%.
+
+## 🧰 Stack
+
+**AI & Data**
+
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
+![FastAPI](https://img.shields.io/badge/-FastAPI-black?style=flat-square&logo=fastapi)
+![LangGraph](https://img.shields.io/badge/-LangGraph-black?style=flat-square&logo=langchain)
+![LLM APIs](https://img.shields.io/badge/-LLM_APIs-black?style=flat-square&logo=openai)
+![Pandas](https://img.shields.io/badge/-Pandas-black?style=flat-square&logo=pandas)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
+![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/-Nextjs-black?style=flat-square&logo=next.js)
+![React Native](https://img.shields.io/badge/-React_Native-black?style=flat-square&logo=react)
+![Expo](https://img.shields.io/badge/-Expo-black?style=flat-square&logo=expo)
+![Astro](https://img.shields.io/badge/-Astro-black?style=flat-square&logo=astro)
+![TailwindCSS](https://img.shields.io/badge/-Tailwindcss-black?style=flat-square&logo=tailwind-css)
+![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
+
+**Backend & Data**
+
+![Node.js](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=node.js)
+![Express](https://img.shields.io/badge/-Expressjs-black?style=flat-square&logo=express)
+![NestJS](https://img.shields.io/badge/-Nestjs-black?style=flat-square&logo=nestjs)
+![GraphQL](https://img.shields.io/badge/-Graphql-black?style=flat-square&logo=graphql)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/-Mongodb-black?style=flat-square&logo=mongodb)
+
+**Cloud, CI & Testing**
+
+![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=amazon-aws)
+![Google Cloud](https://img.shields.io/badge/-Google_Cloud-black?style=flat-square&logo=google-cloud)
+![Cloudflare](https://img.shields.io/badge/-Cloudflare-black?style=flat-square&logo=cloudflare)
+![Vercel](https://img.shields.io/badge/-Vercel-black?style=flat-square&logo=vercel)
+![GitHub Actions](https://img.shields.io/badge/-Github_Actions-black?style=flat-square&logo=github-actions)
+![Jest](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest)
+![Cypress](https://img.shields.io/badge/-Cypress-black?style=flat-square&logo=cypress)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=jzambrano12&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jzambrano12&layout=compact&langs_count=8&hide_border=true&theme=tokyonight)
+
+</div>
 
 ---
 
-Let's connect and create something awesome! 🌈🤖
+<div align="center">
+
+**Building AI products end to end — from architecture to observability.**
+
+Open to remote-first AI Engineering and Tech Lead roles.
+
+</div>
