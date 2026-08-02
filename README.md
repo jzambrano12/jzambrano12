@@ -3,7 +3,6 @@
   **Sr. Software Engineer · Engineering Manager · AI Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jzambrano12-black?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jzambrano12)
-[![Website](https://img.shields.io/badge/Website-jzambrano.me-black?style=flat-square&logo=astro)](https://jzambrano.me/)
 ![Followers](https://img.shields.io/github/followers/jzambrano12?style=flat-square&logo=github&label=Followers&labelColor=black&color=black)
 
 </div>
