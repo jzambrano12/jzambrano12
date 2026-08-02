@@ -1,6 +1,4 @@
 <div align="center">
-# Jorge Zambrano
-
 **Sr. Software Engineer · Engineering Manager · AI Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jzambrano12-black?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jzambrano12)
