@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jzambrano12-black?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jzambrano12)
 [![Website](https://img.shields.io/badge/Website-jzambrano.me-black?style=flat-square&logo=astro)](https://jzambrano.me/)
+![Followers](https://img.shields.io/github/followers/jzambrano12?style=flat-square&logo=github&label=Followers&labelColor=black&color=black)
 
 </div>
 
@@ -52,6 +53,18 @@ Teams:      Squads of up to 6 engineers, plus design, QA and product
 - **Servio App (Co-founder, CEO/CTO)** — React Native + Expo MVP, 50+ discovery interviews, 400+ professionals screened through a 70% automated selection funnel and a Next.js admin panel.
 - **Web3 "Netflix"** — movies minted and sold as NFTs with sub-second playback for purchased titles, plus an IPFS hosting layer that cut storage costs by ~70%.
 
+## 🧭 Career so far
+
+| Years | Role | Where |
+| --- | --- | --- |
+| 2025 → 2026 | Engineering Manager | MUTA |
+| 2025 → 2026 | Co-founder · CEO/CTO | Servio App |
+| 2022 → 2025 | Full-stack Developer (AI & Web3) | Avvy Tech |
+| 2022 | Head of Engineering | Beu |
+| 2021 → 2022 | Senior Front-end Developer | Beu |
+| 2020 → 2021 | Mobile Developer | Global Process Management (NZ) |
+| 2019 → 2020 | Web & Mobile Front-end Developer | Lintellect |
+
 ## 🧰 Stack
 
 **AI & Data**
@@ -92,21 +105,12 @@ Teams:      Squads of up to 6 engineers, plus design, QA and product
 ![Jest](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest)
 ![Cypress](https://img.shields.io/badge/-Cypress-black?style=flat-square&logo=cypress)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=jzambrano12&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jzambrano12&layout=compact&langs_count=8&hide_border=true&theme=tokyonight)
-
-</div>
-
 ---
 
 <div align="center">
 
 **Building AI products end to end — from architecture to observability.**
 
-Open to remote-first AI Engineering and Tech Lead roles.
+Open to remote-first AI Engineering and Tech Lead roles · [Let's talk on LinkedIn](https://www.linkedin.com/in/jzambrano12)
 
 </div>
